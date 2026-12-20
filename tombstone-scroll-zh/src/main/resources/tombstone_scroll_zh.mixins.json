@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8.7",
+  "package": "dev.qmgta.scrollzh.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ReadableScrollMixin"],
+  "injectors": {"defaultRequire": 1}
+}

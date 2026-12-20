@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tombstone_scroll_zh"
+version="0.1.0"
+displayName="墓碑卷轴中文兼容补丁"
+description="从已启用的资源包读取 Corail Tombstone 的简体中文卷轴正文。"
+
+[[mixins]]
+config="tombstone_scroll_zh.mixins.json"
+
+[[dependencies.tombstone_scroll_zh]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.tombstone_scroll_zh]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,21.2)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.tombstone_scroll_zh]]
+modId="tombstone"
+type="required"
+versionRange="[9.5.6]"
+ordering="AFTER"
+side="CLIENT"
