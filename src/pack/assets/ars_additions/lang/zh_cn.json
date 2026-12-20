@@ -202,8 +202,8 @@
   "tooltip.ars_additions.wayfinder.distance": "距其%s格",
   "tooltip.ars_additions.wither_protection_charm": "使你免疫凋零效果",
   "tooltip.ars_additions.wixie_cauldron.storage": "产物存储位置已绑定",
-  "ars_additions.page.advanced_dominion_wand": "高等支配之杖是支配之杖的升级版本，能够控制连接的顺序，也可以一次性连接多个方块。可在圆盘菜单中切换选择第一端/第二端以及连接单体/群体。在群体模式下，Shift右击方块会同时连接所有同类已选中方块。",
-  "ars_additions.page.memory_crystal": "记忆水晶能保存和加载所支持方块与实体的配置数据。Shif右击受支持的方块和实体可将其配置存入当前选中的槽位。再次Shift右击可加载保存的数据。圆盘菜单中有10个可选择的记忆槽位。在圆盘菜单内按Shift可清除槽位，或是锁定槽位以免误改。",
+  "ars_additions.page.advanced_dominion_wand": "高等支配之杖是支配之杖的升级版，能控制连接顺序，也能一次连接多个方块。打开圆盘菜单，可切换先选第一端还是第二端，以及单体或群体连接。在群体模式下，按住Shift右击一个方块，即可一次连接与它相连的所有同类方块。",
+  "ars_additions.page.memory_crystal": "记忆水晶能保存和加载所支持方块与实体的配置数据。按住Shift右击方块或实体，可将其配置存入当前选中的槽位。再次按住Shift右击即可加载保存的配置。打开圆盘菜单可在10个记忆槽位间切换。按住Shift打开圆盘菜单，可清空槽位，也可锁定槽位以防误写。",
   "ars_additions.page.source_spawner": "魔源刷怪笼是以魔源驱动的刷怪笼，会读取附近的收容罐，以此决定刷出哪种生物。每次生成生物都会从附近的魔源罐中消耗魔源，各生物的消耗量不一。可用红石信号禁用。它会输出正比于当前生成延时的比较器信号。",
   "chat.ars_additions.memory_crystal.already_empty": "槽位%s已空",
   "chat.ars_additions.memory_crystal.cannot_lock_empty": "无法锁定空槽位%s",
@@ -238,5 +238,13 @@
   "tooltip.ars_additions.memory_crystal.radial.unlock": "解锁",
   "tooltip.ars_additions.memory_crystal.selected_slot": "所选槽位：%s",
   "tooltip.ars_additions.memory_crystal.slot_has_data": "有数据",
-  "tooltip.ars_additions.memory_crystal.usage": "Shift右击以保存/加载"
+  "tooltip.ars_additions.memory_crystal.usage": "Shift右击以保存/加载",
+  "ars_additions.page.magic_carpet": "放下飞毯，右击即可骑乘。前进时抬头上升，低头下降。也可以按住跳跃键上升，按住潜行键下降。在空中连按两次潜行键即可离开飞毯。",
+  "ars_additions.page.wixie_stacking": "薇克精帮手",
+  "ars_additions.page1.wixie_stacking": "对正在工作的薇克精使用薇克精护符，即可添一名帮手。每多一名帮手，每批就能多合成一次。每次合成仍需消耗50点魔源和一份材料。酿造药水和施加附魔都只能由一名薇克精完成。潜行时空手右击炼药锅，可取回最后放入的帮手护符。打破炼药锅可取回所有帮手的护符。",
+  "chat.ars_additions.magic_carpet.dismount_confirm": "再按一次%s离开飞毯",
+  "chat.ars_additions.wixie_stack.full": "帮手太多啦！这口炼药锅最多只能容纳%s名薇克精。",
+  "entity.ars_additions.magic_carpet": "飞毯",
+  "item.ars_additions.magic_carpet": "飞毯",
+  "tooltip.ars_additions.arcane_permanence.relay_out_of_range": "此火盆超出了奥术永载仪式的加载范围。火盆停止更新时，仪式将暂停。"
 }
