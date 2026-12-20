@@ -1,0 +1,97 @@
+[
+  {
+    "name": "command_feedback_zh",
+    "authors": "ATM10 汉化补丁贡献者",
+    "dynamic": false,
+    "i18n": false
+  },
+  {
+    "target_class": [
+      "mcjty.incontrol.commands.CmdDebug"
+    ],
+    "pairs": [
+      {
+        "key": "Disabled InControl debug mode and cleared spawn history.",
+        "value": "已关闭 InControl 调试模式并清空生成记录。"
+      },
+      {
+        "key": "Enable /incontrol debug before reproducing the failed spawn.",
+        "value": "请先执行 /incontrol debug，再重现生物生成失败的情况。"
+      },
+      {
+        "key": "Enable /incontrol debug before the mob spawns.",
+        "value": "请在生物生成前执行 /incontrol debug。"
+      },
+      {
+        "key": "Look at a mob within 32 blocks or specify a single target.",
+        "value": "请看向 32 格内的生物，或指定单个目标。"
+      },
+      {
+        "key": "No spawn history for this mob. Reproduce the spawn with debug on after the last rule reload.",
+        "value": "没有该生物的生成记录。重新加载规则后，请开启调试模式并让该生物再次生成。"
+      },
+      {
+        "key": "No spawn.json denial recorded for ",
+        "value": "本次调试未发现 spawn.json 拒绝以下实体生成的记录："
+      },
+      {
+        "key": " in this debug session.",
+        "value": "。"
+      },
+      {
+        "key": "Select a single non-player living entity.",
+        "value": "请选择一个玩家以外的活体实体。"
+      },
+      {
+        "key": "Unknown entity type ",
+        "value": "未知的实体类型："
+      },
+      {
+        "key": "Enabled InControl debug mode. Use /incontrol debug mob or /incontrol debug lastfail <mob> [rule].",
+        "value": "已开启 InControl 调试模式。请使用 /incontrol debug mob 或 /incontrol debug lastfail <mob> [rule]。"
+      },
+      {
+        "key": " by rule #",
+        "value": "，规则编号 #"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "org.cyclops.integratedcrafting.command.CommandGenerateCrafting$CommandGenerateCraftingExecutor"
+    ],
+    "pairs": [
+      {
+        "key": "The preset ",
+        "value": "预设 "
+      },
+      {
+        "key": " requires Integrated Tunnels",
+        "value": " 需要安装集成管道。"
+      }
+    ]
+  },
+  {
+    "target_class": [
+      "io.redspace.ironsspellbooks.command.PlaceStructureTemplatesCommand"
+    ],
+    "pairs": [
+      {
+        "key": "Could not load ",
+        "value": "无法加载 "
+      },
+      {
+        "key": "Larger than 48 on an axis, the structure block cannot save these whole: ",
+        "value": "以下结构在某一轴上超过 48 格，结构方块无法完整保存："
+      },
+      {
+        "key": "No structure templates in ",
+        "value": "以下路径中没有结构模板："
+      },
+      {
+        "key": "Placed %d structure templates from %s:%s at %s",
+        "value": "已放置 %d 个来自 %s:%s 的结构模板，坐标为 %s。"
+      }
+    ]
+  }
+]
