@@ -129,5 +129,20 @@
   "yacl3.config.variantsandventures:variantsandventures.murkSpawnMinGroupSize": "暗黑骷髅最小群体规模",
   "yacl3.config.variantsandventures:variantsandventures.murkSpawnMinGroupSize.desc": "在温暖海洋生物群系中一次最少生成的暗黑骷髅数量。",
   "yacl3.config.variantsandventures:variantsandventures.murkSpawnWeight": "暗黑骷髅生成权重",
-  "yacl3.config.variantsandventures:variantsandventures.murkSpawnWeight.desc": "暗黑骷髅的生成权重。值越高，暗黑骷髅在温暖海洋生物群系中相对其他生物生成得越频繁。"
+  "yacl3.config.variantsandventures:variantsandventures.murkSpawnWeight.desc": "暗黑骷髅的生成权重。值越高，暗黑骷髅在温暖海洋生物群系中相对其他生物生成得越频繁。",
+  "yacl3.config.variantsandventures:variantsandventures.category.vanilla_mobs.group.frostbite": "冻尸",
+  "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns": "优化冻尸生成",
+  "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns.desc": "启用后，寒冷生物群系中生成的僵尸有概率被冻尸替代。",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners": "在地牢中启用冻尸刷怪笼",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners.desc": "启用后，寒冷生物群系地牢中的僵尸刷怪笼有概率被冻尸刷怪笼替代。",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers": "在试炼密室中启用冻尸刷怪笼",
+  "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers.desc": "启用后，试炼密室中也可出现冻尸刷怪笼。",
+  "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers": "在试炼密室中启用焦骸刷怪笼",
+  "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers.desc": "启用后，试炼密室中也可出现焦骸刷怪笼。",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel": "冻尸生成的最低 Y 坐标",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel.desc": "冻尸生成的最低 Y 坐标。例如，设为62时，冻尸只会在海平面以上生成。",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance": "冻尸生成概率",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance.desc": "冻尸替代僵尸生成的概率。例如，设为80%时，寒冷生物群系中原应生成僵尸的地方有80%会改为生成冻尸。",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance": "地牢中冻尸刷怪笼的出现概率",
+  "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance.desc": "冻尸刷怪笼替代僵尸刷怪笼的概率。例如，设为80%时，寒冷生物群系地牢中的僵尸刷怪笼有80%会被冻尸刷怪笼替代。"
 }
