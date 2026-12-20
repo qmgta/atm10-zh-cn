@@ -581,5 +581,19 @@
   "entity.relics.falling_star_shockwave": "震荡波碎片",
   "entity.relics.springy_boot_shockwave": "震荡波碎片",
   "relics.message.astral_satchel.contents_too_large": "挎包装不下这么多物品数据",
-  "item.relics.astral_satchel": "星界挎包"
+  "item.relics.astral_satchel": "星界挎包",
+  "relics.description.astral_satchel.ability.subspace": "子空间",
+  "relics.description.astral_satchel.ability.subspace.description": "右击可进入半径为%1$s格的子空间。丢在里面的物品会保存在挎包中。左击物品可将其推开，右击则将其收回物品栏。再次使用挎包即可离开子空间。",
+  "relics.description.astral_satchel.ability.subspace.experience_source.movement": "在子空间中每移动1秒，获得1点经验值",
+  "relics.description.astral_satchel.ability.subspace.experience_source.storing": "每往子空间存入1件物品，获得0.1点经验值",
+  "relics.description.astral_satchel.ability.subspace.rank_modifier.emergency_exit": "遗物持有者在子空间内受到致命伤害时，挎包会将其救回原世界，并使其获得%4$s秒的不死保护。触发后，挎包进入%2$s秒的冷却期，期间无法与其交互。",
+  "relics.description.astral_satchel.ability.subspace.rank_modifier.infinite_stacks": "子空间内的物品堆叠上限提高到10亿。按住Shift右击一组物品，可一次取出物品栏能装下的最大数量。",
+  "relics.description.astral_satchel.ability.subspace.rank_modifier.storage_management": "在物品栏中右击挎包即可打开管理窗口，无需进入子空间就能存放、移动和取出物品。可调整窗口的宽度和高度，最多同时显示%3$s件物品，互不重叠。",
+  "relics.description.astral_satchel.ability.subspace.statistic.prevented_deaths": "已避免的死亡次数",
+  "relics.description.astral_satchel.ability.subspace.statistic.stored_items": "存入的物品数量",
+  "relics.description.astral_satchel.ability.subspace.statistic.subspace_duration": "在子空间中停留的时间",
+  "relics.description.astral_satchel.ability.subspace.statistic.subspace_visits": "进入子空间的次数",
+  "relics.description.astral_satchel.ability.subspace.statistic.withdrawn_items": "取出的物品数量",
+  "relics.description.astral_satchel.description": "这件遗物里面的空间比外表看起来大得多。持有者可以亲自进入挎包的子空间，在群星间自由穿行，把随身物品存放在那里。",
+  "relics.message.astral_satchel.inventory_full": "物品栏空间不足"
 }
