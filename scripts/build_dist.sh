@@ -139,6 +139,13 @@ python3 - "$PSTAGE/pack.mcmeta" "$MC" <<'PY'
 import pathlib, sys
 p = pathlib.Path(sys.argv[1])
 p.write_text(p.read_text(encoding='utf-8').replace('@@MCVER@@', sys.argv[2]), encoding='utf-8')
+# 源文件保留英文底本后缀供导览书校验。8.8 客户端按墓碑卷轴的语言代码出包。
+if sys.argv[2] == '8.8':
+    for old in (p.parent / 'assets/tombstone/text').glob('*_en_us-zh_cn.txt'):
+        new = old.with_name(old.name.removesuffix('_en_us-zh_cn.txt') + '_zh_cn.txt')
+        if new.exists():
+            sys.exit('墓碑卷轴文件名冲突：' + new.name)
+        old.rename(new)
 PY
 python3 scripts/mkzip.py "${CSTAGE}/resourcepacks/${PACK_NAME}.zip" "$PSTAGE"
 rm -rf "$PSTAGE"
