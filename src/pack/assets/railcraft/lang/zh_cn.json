@@ -1164,5 +1164,10 @@
   "item.railcraft.woven_trackman_backpack": "编织的铁路工背包",
   "railcraft.configuration.smoothCartMovement": "平滑矿车移动",
   "railcraft.configuration.turbineEnergyOutputRateMultiplier": "蒸汽涡轮机能量输出速率倍率",
-  "railcraft.configuration.turbinePowerMultiplier": "蒸汽涡轮机功率倍率"
+  "railcraft.configuration.turbinePowerMultiplier": "蒸汽涡轮机功率倍率",
+  "entity.railcraft.diesel_locomotive": "柴油机车",
+  "item.railcraft.diesel_locomotive": "柴油机车",
+  "screen.railcraft.locomotive.diesel.mode.description.idle": "让引擎保持怠速运转，既能保温，又能减少燃料消耗。",
+  "screen.railcraft.locomotive.diesel.mode.description.running": "让机车运行",
+  "screen.railcraft.locomotive.diesel.mode.description.shutdown": "关闭引擎。机车停止行驶，引擎逐渐冷却。"
 }
