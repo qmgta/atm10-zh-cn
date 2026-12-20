@@ -3022,6 +3022,22 @@
    "e43317e3743e6143ee6c41352c5b83ebee634804": "books-8.0"
   }
  },
+ "assets/tombstone/text/nights_of_nour_1_en_us-zh_cn.txt": {
+  "sha1": "4d359e1dc4cbf326b95a3e67b05814bc3031064b",
+  "src": "assets/tombstone/text/nights_of_nour_1_en_us.txt"
+ },
+ "assets/tombstone/text/nights_of_nour_2_en_us-zh_cn.txt": {
+  "sha1": "cc8d644dc891e42f1b97ef98c68eff00f0e3451c",
+  "src": "assets/tombstone/text/nights_of_nour_2_en_us.txt"
+ },
+ "assets/tombstone/text/nights_of_nour_3_en_us-zh_cn.txt": {
+  "sha1": "77534be26853996f613cd85b263105fe9966082d",
+  "src": "assets/tombstone/text/nights_of_nour_3_en_us.txt"
+ },
+ "assets/tombstone/text/nights_of_nour_4_en_us-zh_cn.txt": {
+  "sha1": "c2a726be6ca8dc1aef99df82d604b592659035d2",
+  "src": "assets/tombstone/text/nights_of_nour_4_en_us.txt"
+ },
  "assets/tombstone/text/rite_of_silent_bond_1_en_us-zh_cn.txt": {
   "sha1": "499a37d10f2d33e56a2a30caf2eee82d1afdbd7e",
   "src": "assets/tombstone/text/rite_of_silent_bond_1_en_us.txt",
