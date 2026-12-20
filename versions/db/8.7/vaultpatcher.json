@@ -2236,6 +2236,70 @@
    }
   ]
  },
+ "command_feedback_zh.json": {
+  "blocks": [
+   {
+    "classes": {
+     "mcjty.incontrol.commands.CmdDebug": {
+      "actual": "mcjty.incontrol.commands.CmdDebug",
+      "how": "declared",
+      "jar": "incontrol-1.21-10.3.1.jar"
+     }
+    },
+    "i": 1,
+    "jars": [
+     "incontrol-1.21-10.3.1.jar"
+    ],
+    "keys": {
+     " by rule #": "missing",
+     " in this debug session.": "missing",
+     "Disabled InControl debug mode and cleared spawn history.": "missing",
+     "Enable /incontrol debug before reproducing the failed spawn.": "missing",
+     "Enable /incontrol debug before the mob spawns.": "missing",
+     "Enabled InControl debug mode. Use /incontrol debug mob or /incontrol debug lastfail <mob> [rule].": "missing",
+     "Look at a mob within 32 blocks or specify a single target.": "missing",
+     "No spawn history for this mob. Reproduce the spawn with debug on after the last rule reload.": "missing",
+     "No spawn.json denial recorded for ": "missing",
+     "Select a single non-player living entity.": "missing",
+     "Unknown entity type ": "missing"
+    }
+   },
+   {
+    "classes": {
+     "org.cyclops.integratedcrafting.command.CommandGenerateCrafting$CommandGenerateCraftingExecutor": {
+      "actual": "org.cyclops.integratedcrafting.command.CommandGenerateCrafting$CommandGenerateCraftingExecutor",
+      "how": "declared",
+      "jar": "integratedcrafting-1.21.1-neoforge-1.8.2.jar"
+     }
+    },
+    "i": 2,
+    "jars": [
+     "integratedcrafting-1.21.1-neoforge-1.8.2.jar"
+    ],
+    "keys": {
+     " requires Integrated Tunnels": "missing",
+     "The preset ": "missing"
+    }
+   },
+   {
+    "classes": {
+     "io.redspace.ironsspellbooks.command.PlaceStructureTemplatesCommand": {
+      "actual": null,
+      "how": "not_found",
+      "jar": null
+     }
+    },
+    "i": 3,
+    "jars": [],
+    "keys": {
+     "Could not load ": "missing",
+     "Larger than 48 on an axis, the structure block cannot save these whole: ": "missing",
+     "No structure templates in ": "missing",
+     "Placed %d structure templates from %s:%s at %s": "missing"
+    }
+   }
+  ]
+ },
  "commoncapabilities.json": {
   "blocks": [
    {
