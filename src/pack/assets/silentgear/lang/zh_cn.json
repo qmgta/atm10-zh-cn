@@ -1222,7 +1222,7 @@
   "command.silentgear.parts.describe.materials": "材料:",
   "command.silentgear.parts.describe.type": "部件类型:",
   "command.silentgear.parts.describe.visible": "可见:",
-  "command.silentgear.parts.describe.visible.no": "No",
+  "command.silentgear.parts.describe.visible.no": "否",
   "command.silentgear.parts.describe.visible.yes": "是",
   "command.silentgear.parts.list.header": "已注册的部件:",
   "command.silentgear.parts.list.total": "总计：%s 个部件",

@@ -25,6 +25,7 @@
   "info.mffs.field_permission.bypass_confiscation.tooltip": "允许玩家在防御区域内使用遥控。",
   "info.mffs.field_permission.remote_control": "远程控制",
   "info.mffs.field_permission.remote_control.tooltip": "允许玩家在防御区域内使用遥控。",
+  "info.mffs.field_permission.warp_sneak": "潜行穿越",
   "info.mffs.interdiction_matrix.warning": "[%s] 警告！您接近扫描范围！",
   "info.mffs.interdiction_matrix.no_entry": "[%s] 立即离开此区域。您无权进入。",
   "info.mffs.interdiction_matrix.no_permission": "[%s] 您没有权限进行此操作！",
@@ -181,5 +182,6 @@
   "advancements.mffs.custom_camouflage.title": "进入矩阵",
   "advancements.mffs.custom_camouflage.description": "使用自定义模式与伪装模块",
   "item.mffs.reinforcement_module": "强化模块",
-  "item.mffs.reinforcement_module.description": "使力场方块免疫凋灵的破坏。"
+  "item.mffs.reinforcement_module.description": "使力场方块免疫凋灵的破坏。",
+  "info.mffs.field_permission.warp_sneak.tooltip": "允许玩家潜行穿过力场。"
 }

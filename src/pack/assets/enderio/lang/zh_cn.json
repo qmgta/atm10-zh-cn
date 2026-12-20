@@ -273,6 +273,8 @@
   "enderio.glass_collision.mobs_pass": "仅怪物可穿行",
   "enderio.glass_collision.players_block": "仅玩家无法穿行",
   "enderio.glass_collision.players_pass": "仅玩家可穿行",
+  "enderio.glass_collision.monster_block": "仅怪物无法穿行",
+  "enderio.glass_collision.monster_pass": "仅怪物可穿行",
   "enderio.powered_spawner_mode.capture": "捕获生物",
   "enderio.powered_spawner_mode.spawn": "生成生物",
   "enderio.redstone_control.active_with_signal": "收到信号工作",
@@ -1096,5 +1098,9 @@
   "There is no item in the input": "未输入物品",
   "Install a capacitor to be able to use this machine": "安装电容才能使用机器",
   "There is not enough power to use the machine": "能量不足，机器无法工作",
-  "There is not enough room for the output": "输出槽空间不足"
+  "There is not enough room for the output": "输出槽空间不足",
+  "resourcePack.enderio.athena": "末影接口 Athena 连接纹理",
+  "tooltip.enderio.conduit.slot.fluid_filter": "流体过滤器槽位",
+  "tooltip.enderio.conduit.slot.item_filter": "物品过滤器槽位",
+  "tooltip.enderio.conduit.slot.redstone_filter": "红石过滤器槽位"
 }

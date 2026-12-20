@@ -238,5 +238,9 @@
   "yog.armor.hover.off": "悬浮模式已被禁用。",
   "yog.armor.hover.on": "悬浮模式已被启用。",
   "yog.pump.liquid": "- %s：%s mB",
-  "yog.spawner.setting": "请选择要刷怪笼要生成的实体"
+  "yog.spawner.setting": "请选择要刷怪笼要生成的实体",
+  "quarryplus.gui.adv_pump.delete": "删除",
+  "quarryplus.gui.adv_pump.frame": "框架",
+  "quarryplus.gui.adv_pump.modules": "模块",
+  "quarryplus.gui.adv_pump.search_downward": "向下搜索"
 }

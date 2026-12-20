@@ -3,8 +3,8 @@
   "block.irons_lib.player_statue": "Patreon雕像",
   "block.irons_lib.player_statue.unset_player": "未设置",
   "block.irons_lib.player_statue.unknown_player": "未知",
-  "block.irons_lib.player_statue.guide.1": "使用赞助者的命名牌来设置玩家",
-  "block.irons_lib.player_statue.guide.2": "潜行点击以编辑姿势",
+  "block.irons_lib.player_statue.guide.1": "将命名牌改为“巫师”级及以上赞助者的游戏名，右击雕像绑定",
+  "block.irons_lib.player_statue.guide.2": "绑定后，空手潜行右击可调整姿势",
   "block.irons_lib.player_statue.pose_guide": "点击设置姿势",
   "block.irons_lib.player_statue.pose.neutral": "中立",
   "block.irons_lib.player_statue.pose.attention": "警觉",
@@ -82,6 +82,8 @@
   "block.irons_lib.player_statue.pose.salute": "敬礼",
   "block.irons_lib.player_statue.pose.dafoe_i": "达福 I",
   "block.irons_lib.player_statue.pose.dafoe_ii": "达福 II",
+  "block.irons_lib.player_statue.pose.him": "侧身举臂",
+  "block.irons_lib.player_statue.pose.dinnerbone": "上下颠倒",
   "transmog.irons_lib.merrymancer": "圣诞法师",
   "transmog.irons_lib.merrymancer_hat": "圣诞法师帽"
 }

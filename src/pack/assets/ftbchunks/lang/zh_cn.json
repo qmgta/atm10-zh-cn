@@ -105,7 +105,7 @@
   "ftbchunks.config.client.minimap.zoom": "缩放",
   "ftbchunks.config.client.minimap.blur_mode": "模糊模式",
   "ftbchunks.minimap.blur_mode.auto": "自动",
-  "ftbchunks.minimap.blur_mode.on": "On",
+  "ftbchunks.minimap.blur_mode.on": "开",
   "ftbchunks.minimap.blur_mode.off": "关",
   "ftbchunks.config.client.minimap.reticle": "准星线",
   "ftbchunks.config.client.minimap.square": "方形小地图",
