@@ -408,7 +408,7 @@
   "jei.silentgear.dagger.desc": "基本上是一把很轻的剑。伤害低，范围短，但攻击速度非常快。它还会在命中目标时降低其无敌时间。",
   "jei.silentgear.excavator.desc": "3x3范围挖掘沙土。",
   "jei.silentgear.hammer.desc": "3x3范围挖掘石头与矿物。 默认情况下，矿石仅在被瞄准时挖掘。",
-  "jei.silentgear.katana.desc": "稍微快一点的一把剑，但比经典剑略弱。砍刀也可以比标准剑范围更远一点。",
+  "jei.silentgear.katana.desc": "武士刀比普通的剑更重，威力也更大。",
   "jei.silentgear.machete.desc": "多功能刀片。它是一把剑，斧头和镰刀，但最适合用作一把剑。攻击速度稍慢，但比标准剑有更高的伤害。像镰刀一样，它可以清理一片区域的植物，但范围较小。",
   "jei.silentgear.mattock.desc": "最终的农具，能够耕种和挖掘土壤和砍伐木材。比铲子或斧头慢一点，但更耐用。能工作在任何需要锄头的地方。",
   "jei.silentgear.paxel.desc": "一种集镐、斧、铲于一体的工具。它有一个小的耐久性加成，但有挖掘速度和附魔性的小惩罚。",
@@ -1294,5 +1294,11 @@
   "item.silentgear.paint.color": "颜色：%s",
   "entity.silentgear.thrown_trident": "投掷的三叉戟",
   "block.silentgear.wall_stone_torch": "墙上石火把",
-  "property.silentgear.enchantment_damage": "附魔伤害"
+  "property.silentgear.enchantment_damage": "附魔伤害",
+  "jei.silentgear.mace.desc": "沉重的武器。下落时对目标发动猛击可造成额外伤害。",
+  "jei.silentgear.trident.desc": "既可投掷，也可用于近战。支持激流、忠诚、引雷等三叉戟附魔。",
+  "trait.silentgear.dulling": "钝化",
+  "trait.silentgear.dulling.desc": "装备受损越重，攻击伤害和采掘速度就越低",
+  "trait.silentgear.flutter": "轻飘",
+  "trait.silentgear.flutter.desc": "穿戴盔甲时增加安全摔落距离"
 }
