@@ -1408,5 +1408,16 @@
   "jm.waypoint.player_min_distance": "玩家路径点最近距离",
   "jm.waypoint.player_min_distance.tooltip": "其他玩家的头像路径点最近从离你多少格（米）起才显示，这样近处能直接看见的玩家头像就不会挡视线。设为 0 则不限最近距离。",
   "jm.waypoint.settings.color_settings": "颜色设置",
-  "jm.waypoint.settings.color_settings.tooltip": "编辑图标、光柱与标签的颜色。"
+  "jm.waypoint.settings.color_settings.tooltip": "编辑图标、光柱与标签的颜色。",
+  "jm.advanced.single_multiplayer_folder": "多人游戏共用数据文件夹",
+  "jm.advanced.single_multiplayer_folder.tooltip": "将所有多人游戏数据保存在离线文件夹中，不再为每个服务器单独创建文件夹。注意，启用后登录不同服务器会导致地图数据相互覆盖。",
+  "jm.common.cycle_minimap_zoom": "循环缩放小地图",
+  "jm.common.cycle_minimap_zoom.tooltip": "小地图缩到最小后再按缩小键会跳到最大，放到最大后再按放大键会跳到最小。",
+  "jm.fullscreen.close_on_teleport": "传送后关闭地图",
+  "jm.fullscreen.close_on_teleport.tooltip": "通过全屏地图的右键菜单或路径点菜单传送后，自动关闭全屏地图。",
+  "jm.minimap.zoom_level": "缩放级别",
+  "jm.minimap.zoom_level.tooltip": "小地图的缩放级别，范围为1（最小）至7（最大）。",
+  "jm.server.players_manage_global_waypoints": "允许普通玩家编辑全局路径点",
+  "jm.server.players_manage_global_waypoints.tooltip": "允许非管理员玩家添加、编辑和删除全局路径点及路径点组。",
+  "key.journeymap.minimap_hold": "按住显示小地图"
 }
